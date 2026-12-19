@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://nextcorebd.com"><img src="assets/header.svg" width="100%" alt="NextCore BD: build smarter systems, automate what slows you down"></a>
+<a href="https://nextcorebd.com"><img src="assets/header.svg" width="100%" alt="NextCore BD: build smarter systems, automate what slows you down. A customer message becomes an order, an invoice and a CRM entry."></a>
 
 [![Website](https://img.shields.io/badge/Website-nextcorebd.com-6D3AE0?style=for-the-badge)](https://nextcorebd.com)
 [![Email](https://img.shields.io/badge/Email-info%40nextcorebd.com-2A0F5E?style=for-the-badge)](mailto:info@nextcorebd.com)
